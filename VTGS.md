@@ -6,7 +6,7 @@ Vermin Tide Get-better-at-communicating System.
 
 |Setting|Effect|
 |---|---|
-|Keybind|The key to open VTGS|
+|Keybind|The key to open VTGS. Default 'V'. It is the first character in the commands you see below.|
 |Prepend|If this is enabled, the command you typed will be prepended to the output. **[VGS]** SIGMAR|
 
 ## Commands
