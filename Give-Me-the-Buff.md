@@ -1,0 +1,1 @@
+Buffs parties and doesn't afraid of anything.
